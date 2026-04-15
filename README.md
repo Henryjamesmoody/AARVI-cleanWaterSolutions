@@ -39,6 +39,7 @@ src/
   * css/styles.css
   * js/main.js
   * images/
+  * 
   * index.html
 
 Customization:
